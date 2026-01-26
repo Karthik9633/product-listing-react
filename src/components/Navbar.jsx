@@ -1,15 +1,15 @@
 import { useState } from "react";
 
-export default function Navbar() {
+function Navbar() {
     const [open, setOpen] = useState(false);
 
     return (
-        <nav className="bg-indigo-600 text-white shadow">
+        <nav className="sticky top-0 z-50 bg-indigo-600 text-white shadow">
             <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-                <h1 className="text-xl font-bold">Product Store</h1>
+                <h1 className="text-xl font-bold">Urban Store</h1>
 
                 <ul className="hidden md:flex gap-6 items-center">
-                    <li className="hover:text-gray-200 cursor-pointer">Home</li>
+                    <li className="hover:text-gray-200 cursor-pointer"><a href="#home">Home</a></li>
                     <li className="hover:text-gray-200 cursor-pointer">About</li>
                     <li className="hover:text-gray-200 cursor-pointer">Contact</li>
 
@@ -44,3 +44,4 @@ export default function Navbar() {
         </nav>
     );
 }
+export default Navbar
