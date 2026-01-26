@@ -1,4 +1,4 @@
-export default function Filters({
+ function Filters({
   search,
   setSearch,
   category,
@@ -41,3 +41,5 @@ export default function Filters({
     </div>
   );
 }
+
+export default Filters
