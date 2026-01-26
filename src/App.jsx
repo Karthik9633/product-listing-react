@@ -1,8 +1,8 @@
 import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Filters from "./components/Filters";
-import ProductGrid from "./components/ProductGrid";
-import productsData from "./data/products";
+import ProductGrid from "./components/ProductGrid.jsx";
+import productsData from "./data/product";
 
 export default function App() {
   const [search, setSearch] = useState("");
