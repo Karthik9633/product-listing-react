@@ -24,6 +24,8 @@ export default function Filters({
         <option value="All">All Categories</option>
         <option value="Electronics">Electronics</option>
         <option value="Fashion">Fashion</option>
+        <option value="Furniture">Furniture</option>
+        <option value="Home">Home</option>
       </select>
 
       <select
