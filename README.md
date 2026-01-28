@@ -1,5 +1,7 @@
 # 🛍️ UrbanStore – Product Listing Webpage
 
+🔗 Live Demo:https://karthik9633.github.io/product-listing-react/
+
 UrbanStore is a responsive and user-friendly product listing web application developed using **React** and **Tailwind CSS**.  
 This project demonstrates the use of modern frontend development practices such as component-based architecture, state management, conditional rendering, and responsive UI design.
 
@@ -94,7 +96,7 @@ product-listing-react/ <br>
 Follow the steps below to run the project locally:
 
 ### 1️⃣ Clone the Repository
-```bash
+
 git clone https://github.com/USERNAME/product-listing-react.git
 
 cd product-listing-react
@@ -102,6 +104,8 @@ cd product-listing-react
 npm install
 
 npm run dev
+
+
 
 The application will start locally and can be accessed through the browser.
 
